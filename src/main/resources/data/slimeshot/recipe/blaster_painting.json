@@ -9,7 +9,7 @@
     "id": "minecraft:painting",
     "count": 1,
     "components": {
-      "minecraft:item_name": "Blaster Painting",
+      "minecraft:item_name": "Sexy Fella ",
       "minecraft:entity_data": {
         "id": "minecraft:painting",
         "variant": "slimeshot:blaster_painting"
