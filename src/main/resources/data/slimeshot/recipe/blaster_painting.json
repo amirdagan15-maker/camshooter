@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:painting" },
+    { "item": "minecraft:slime_ball" }
+  ],
+  "result": {
+    "id": "minecraft:painting",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": "Blaster Painting",
+      "minecraft:entity_data": {
+        "id": "minecraft:painting",
+        "variant": "slimeshot:blaster_painting"
+      }
+    }
+  }
+}
