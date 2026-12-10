@@ -12,7 +12,7 @@
       "minecraft:item_name": "Sexy Fella ",
       "minecraft:entity_data": {
         "id": "minecraft:painting",
-        "variant": "slimeshot:blaster_painting"
+        "variant": "slimeshot:sexy_fella"
       }
     }
   }
